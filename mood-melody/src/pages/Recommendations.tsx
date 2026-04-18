@@ -25,7 +25,7 @@ const Recommendations: React.FC = () => {
       setLoading(true);
       setError(null);
       try {
-        const response = await fetch(`http://localhost:5000/api/music/recommendations?emotion=${selectedEmotion}`);
+       const response = await fetch(`${import.meta.env.VITE_API_BASE_URL}/api/music/recommendations?emotion=${selectedEmotion}`);
         if (!response.ok) {
           throw new Error('Failed to fetch recommendations');
         }
