@@ -11,7 +11,7 @@ app = Flask(__name__)
 CORS(app, origins=[
     "http://localhost:5173", 
     "http://localhost:8080",                 # local dev
-    "https://your-app.vercel.app"             # replace with your actual Vercel URL
+    "https://multimodal-eta.vercel.app"            # replace with your actual Vercel URL
 ])
 
 app.register_blueprint(auth_bp, url_prefix="/api/auth")
